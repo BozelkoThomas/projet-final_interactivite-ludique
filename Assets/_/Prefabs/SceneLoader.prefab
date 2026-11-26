@@ -45,3 +45,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
   nomDeLaScene: Introduction
+  fadeInAuDemarrage: 1
+  delaiAvantFadeIn: 0.2
+  dureeFadeIn: 0.5
+  delaiAvantFadeOut: 0.2
+  dureeFadeOut: 0.5
+  delaiApresFadeOut: 0.2
+  ecranNoir: {fileID: 0}
+  fadeAudio: 1
+  musiqueSource: {fileID: 0}
