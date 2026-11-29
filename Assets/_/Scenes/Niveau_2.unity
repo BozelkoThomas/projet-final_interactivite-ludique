@@ -2338,10 +2338,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1200, y: 600}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -5417,6 +5417,7 @@ GameObject:
   - component: {fileID: 508802359}
   - component: {fileID: 508802358}
   - component: {fileID: 508802360}
+  - component: {fileID: 508802361}
   m_Layer: 5
   m_Name: Texte_Argent
   m_TagString: Untagged
@@ -5558,6 +5559,23 @@ MonoBehaviour:
   moneyText: {fileID: 508802358}
   argentTotalVariable: {fileID: 11400000, guid: 5dcd14d0e7c448649822662868b5a219, type: 2}
   maxMoney: 1000
+--- !u!111 &508802361
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 508802356}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 7400000, guid: 154b27c033b05314f803ba74efb5acf5, type: 2}
+  m_Animations:
+  - {fileID: 7400000, guid: 154b27c033b05314f803ba74efb5acf5, type: 2}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0
 --- !u!1001 &513534642
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18961,6 +18979,8 @@ GameObject:
   - component: {fileID: 1784860527}
   - component: {fileID: 1784860530}
   - component: {fileID: 1784860529}
+  - component: {fileID: 1784860532}
+  - component: {fileID: 1784860531}
   m_Layer: 0
   m_Name: Trigger_Dialogue_2
   m_TagString: Untagged
@@ -19051,6 +19071,8 @@ MonoBehaviour:
   - {fileID: 1784860517}
   - {fileID: 1784860526}
   - {fileID: 1784860527}
+  - {fileID: 1784860532}
+  - {fileID: 1784860531}
   exitActions:
   - {fileID: 1784860530}
   - {fileID: 1784860529}
@@ -19214,6 +19236,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
   target: {fileID: 355169893}
+  operation: 1
+--- !u!114 &1784860531
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784860514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 508802356}
+  operation: 0
+--- !u!114 &1784860532
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784860514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 508802356}
   operation: 1
 --- !u!1001 &1800289801
 PrefabInstance:
@@ -20291,6 +20343,8 @@ GameObject:
   - component: {fileID: 1875929557}
   - component: {fileID: 1875929556}
   - component: {fileID: 1875929558}
+  - component: {fileID: 1875929560}
+  - component: {fileID: 1875929559}
   m_Layer: 0
   m_Name: Trigger_Dialogue_3
   m_TagString: Untagged
@@ -20380,6 +20434,8 @@ MonoBehaviour:
   - {fileID: 1875929547}
   - {fileID: 1875929554}
   - {fileID: 1875929558}
+  - {fileID: 1875929560}
+  - {fileID: 1875929559}
   exitActions:
   - {fileID: 1875929557}
   - {fileID: 1875929556}
@@ -20529,6 +20585,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.AudioAction
   target: {fileID: 120286153}
   operation: 0
+--- !u!114 &1875929559
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875929544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 508802356}
+  operation: 0
+--- !u!114 &1875929560
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875929544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 508802356}
+  operation: 1
 --- !u!1 &1895325114 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 111294, guid: fcd06c9319e99cc4bbee7ce7730d9422, type: 3}
