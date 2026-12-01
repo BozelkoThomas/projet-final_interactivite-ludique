@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 539c9a3ada474a44aae1bede838df71c
+guid: c76192e3e5a12f04995c89ed793aa6d1
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable: []
@@ -32,11 +32,11 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: looking_around
+      name: looking
       takeName: mixamo.com
       internalID: -203655887218126122
       firstFrame: 0
-      lastFrame: 364
+      lastFrame: 362
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
