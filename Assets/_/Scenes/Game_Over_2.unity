@@ -3947,7 +3947,7 @@ AudioSource:
   m_GameObject: {fileID: 989504380}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 5158137875803829145, guid: aa20a93044911d443a5896e7c002f672, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 8693e82a81dc2a04a97b9010679060ab, type: 3}
   m_PlayOnAwake: 1
@@ -5820,6 +5820,7 @@ GameObject:
   - component: {fileID: 1600420495}
   - component: {fileID: 1600420494}
   - component: {fileID: 1600420493}
+  - component: {fileID: 1600420496}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -5914,6 +5915,18 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!114 &1600420496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1600420491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ef45a10c6d0dcb4c90a1d399c79d9f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CursorManager
 --- !u!1001 &1605212365
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7267,7 +7280,7 @@ AudioSource:
   m_GameObject: {fileID: 1863532427}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -4965228932214316179, guid: aa20a93044911d443a5896e7c002f672, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 772d22c6aaf05c8439b18d6a7256af8d, type: 3}
   m_PlayOnAwake: 0
@@ -7680,7 +7693,7 @@ AudioSource:
   m_GameObject: {fileID: 1957958155}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -4965228932214316179, guid: aa20a93044911d443a5896e7c002f672, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 772d22c6aaf05c8439b18d6a7256af8d, type: 3}
   m_PlayOnAwake: 0

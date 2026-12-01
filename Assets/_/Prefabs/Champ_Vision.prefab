@@ -88,6 +88,7 @@ GameObject:
   - component: {fileID: 3915883782634556460}
   - component: {fileID: 3340964893808614990}
   - component: {fileID: 5814540161858049902}
+  - component: {fileID: 4876293126098654115}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -180,6 +181,25 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &4876293126098654115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1226893697029894125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e68dbbee0478d7f48b4bc115211c32f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FollowPositionOnly
+  enableFollow: 1
+  mode: 1
+  target: {fileID: 0}
+  offset: {x: 0, y: 2.6, z: -0.2}
+  yawAngle: 180
+  targetCamera: {fileID: 0}
+  invertFacing: 0
 --- !u!1 &3043488612448599779
 GameObject:
   m_ObjectHideFlags: 0

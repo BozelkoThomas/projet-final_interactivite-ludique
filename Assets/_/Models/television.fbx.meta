@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: television1_gris_television
-    second: {fileID: 2100000, guid: bb7222f8548da3247b49d4aea28d79f4, type: 2}
+    second: {fileID: 2100000, guid: 9984ee1b492d23b49912cec0b95a2d0f, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule

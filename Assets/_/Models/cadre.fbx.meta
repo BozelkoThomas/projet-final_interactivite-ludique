@@ -18,7 +18,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: texture_cadre
-    second: {fileID: 2100000, guid: 078d9291ebe1e0f4fb61bd35fa497f27, type: 2}
+    second: {fileID: 2100000, guid: cbfe44a9e3e6c6c4e8d0ae348c6ac679, type: 2}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
