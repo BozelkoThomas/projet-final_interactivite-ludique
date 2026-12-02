@@ -181,7 +181,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: L'appel de la mort
+  m_text: Le Dernier Jour
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 33f81f41c12c6ee4e8858a76eac30ae7, type: 2}
   m_sharedMaterial: {fileID: -1727880689698606241, guid: 33f81f41c12c6ee4e8858a76eac30ae7, type: 2}
@@ -215,8 +215,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -4197,6 +4197,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ef45a10c6d0dcb4c90a1d399c79d9f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CursorManager
+  cursorVisible: 1
 --- !u!4 &1086085146 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 413302, guid: b7a38067f963ba848b3614156d1280af, type: 3}

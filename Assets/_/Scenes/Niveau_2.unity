@@ -1705,7 +1705,7 @@ MonoBehaviour:
   space: 0
   cancelPhysicsWhileMoving: 1
   animate: 1
-  duration: 0.5
+  duration: 0.45
   ease: 1
   customCurve:
     serializedVersion: 2
@@ -1838,7 +1838,7 @@ MonoBehaviour:
   space: 0
   cancelPhysicsWhileMoving: 1
   animate: 1
-  duration: 2
+  duration: 1.8
   ease: 3
   customCurve:
     serializedVersion: 2
@@ -4306,7 +4306,7 @@ PrefabInstance:
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[2].sentence
       value: "Par contre, la propri\xE9taire a install\xE9 une cam\xE9ra et tu dois
-        trouver une mani\xE8re de la d\xE9sactiver."
+        trouver une mani\xE8re de la d\xE9sactiver si tu veux pas finir d\xE9masqu\xE9."
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[0].skipDelayTime
@@ -5129,7 +5129,7 @@ PrefabInstance:
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[1].sentence
       value: "Il y a quelqu'un au guichet, tu peux s\xFBrement le distraire et lui
-        voler sa carte de guichet. Je te donne 125$ si tu me ram\xE8ne \xE7a vite!"
+        voler sa carte. Je te donne 125$ si tu me ram\xE8ne \xE7a vite!"
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[2].sentence
@@ -7081,7 +7081,7 @@ MonoBehaviour:
   - {fileID: 670026650}
   - {fileID: 670026651}
   exitActions: []
-  holdTime: 2
+  holdTime: 1.6
   afterTrigger: 0
   debugLogging: 1
   showHintMaterial: 0
@@ -8745,7 +8745,7 @@ MonoBehaviour:
   modifyPosition: 0
   position: {x: 0, y: 0, z: 0}
   modifyRotation: 1
-  rotation: {x: 0, y: -105, z: 0}
+  rotation: {x: 0, y: 285, z: 0}
   modifyScale: 0
   scale: {x: 1, y: 1, z: 1}
   valueMode: 1
@@ -8754,7 +8754,7 @@ MonoBehaviour:
   space: 0
   cancelPhysicsWhileMoving: 1
   animate: 1
-  duration: 2
+  duration: 2.2
   ease: 3
   customCurve:
     serializedVersion: 2
@@ -8806,7 +8806,7 @@ MonoBehaviour:
   space: 0
   cancelPhysicsWhileMoving: 1
   animate: 1
-  duration: 0.5
+  duration: 0.55
   ease: 1
   customCurve:
     serializedVersion: 2
@@ -8964,7 +8964,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 1665605319}
+  target: {fileID: 1468669222}
   operation: 1
 --- !u!4 &867165926 stripped
 Transform:
@@ -10559,7 +10559,7 @@ MonoBehaviour:
   - {fileID: 1003229379}
   - {fileID: 1003229378}
   exitActions: []
-  holdTime: 1
+  holdTime: 0.9
   afterTrigger: 0
   debugLogging: 1
   showHintMaterial: 0
@@ -13833,7 +13833,7 @@ MonoBehaviour:
   space: 0
   cancelPhysicsWhileMoving: 1
   animate: 1
-  duration: 0.5
+  duration: 0.45
   ease: 1
   customCurve:
     serializedVersion: 2
@@ -13885,7 +13885,7 @@ MonoBehaviour:
   space: 0
   cancelPhysicsWhileMoving: 1
   animate: 1
-  duration: 1
+  duration: 0.9
   ease: 3
   customCurve:
     serializedVersion: 2
@@ -16438,6 +16438,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 472912, guid: 471247d5cf89b2c46bcde0f08524197e, type: 3}
   m_PrefabInstance: {fileID: 1658341806}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1468669222 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2640312645781600226, guid: 45ee28361d9f2804b859e66c5e9a9b35, type: 3}
+  m_PrefabInstance: {fileID: 1858257673}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1477528770 stripped
 Transform:
@@ -20031,8 +20036,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[1].sentence
-      value: "Je connais quelqu'un qui cherche un complice pour un gros coup cette
-        nuit. Tu peux le rejoindre au centre-ville pr\xE8s de la banque. Bonne chance. "
+      value: "Je connais quelqu'un qui cherche un complice pour un vol vers 23h.
+        Tu peux le rejoindre au centre-ville pr\xE8s de la banque. "
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[2].sentence
@@ -20516,15 +20521,15 @@ PrefabInstance:
     - target: {fileID: 2244116114512660668, guid: 45ee28361d9f2804b859e66c5e9a9b35, type: 3}
       propertyPath: 'actions.Array.data[3]'
       value: 
-      objectReference: {fileID: 860346817}
+      objectReference: {fileID: 860346827}
     - target: {fileID: 2244116114512660668, guid: 45ee28361d9f2804b859e66c5e9a9b35, type: 3}
       propertyPath: 'actions.Array.data[4]'
       value: 
-      objectReference: {fileID: 860346816}
+      objectReference: {fileID: 860346817}
     - target: {fileID: 2244116114512660668, guid: 45ee28361d9f2804b859e66c5e9a9b35, type: 3}
       propertyPath: 'actions.Array.data[5]'
       value: 
-      objectReference: {fileID: 860346827}
+      objectReference: {fileID: 860346816}
     - target: {fileID: 2244116114512660668, guid: 45ee28361d9f2804b859e66c5e9a9b35, type: 3}
       propertyPath: 'actions.Array.data[6]'
       value: 

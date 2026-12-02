@@ -5801,7 +5801,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[0].sentence
@@ -5811,12 +5811,11 @@ PrefabInstance:
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[1].sentence
       value: "Ne bouge pas tant que la police n'est pas l\xE0. Si jamais je me fais
-        prendre, prends l'argent et part avec la voiture stationn\xE9e devant le
-        parc."
+        prendre, prends le sac et pars avec la camionnette."
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[2].sentence
-      value: "Reste sur le c\xF4t\xE9, et garde un oeil..."
+      value: "J'esp\xE8re que les coffres sont pas vides... Bon, il faut se d\xE9p\xEAcher!"
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[0].skipDelayTime
@@ -5833,7 +5832,7 @@ PrefabInstance:
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[2].dialogueCharacter
       value: 
-      objectReference: {fileID: 11400000, guid: 8a764f37fc7795840a8f3cafbb22fe51, type: 2}
+      objectReference: {fileID: 11400000, guid: e916ca1d3ad16d0438f8df75e530ad49, type: 2}
     m_RemovedComponents:
     - {fileID: 5992440063495275401, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
     m_RemovedGameObjects: []
@@ -6624,12 +6623,12 @@ PrefabInstance:
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[0].sentence
       value: "Salut, c'est toi qui dois m'aider \xE0 voler la banque? J'aurais jamais
-        imagin\xE9 un bonhomme comme toi..."
+        imagin\xE9 un quelqu'un comme toi..."
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[1].sentence
       value: Oui, tu as bien entendu. On va voler une banque et se faire beaucoup
-        de cash! Va vers la banque, je te rejoins dans deux secondes.
+        d'argent! Va vers la banque, je te rejoins dans deux secondes.
       objectReference: {fileID: 0}
     - target: {fileID: 8557568673631317014, guid: cc0b3ff4467379548b7df5f7e83dd6a2, type: 3}
       propertyPath: sentences.Array.data[2].sentence
@@ -12982,7 +12981,7 @@ Transform:
   m_GameObject: {fileID: 889757210}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071062, z: -0, w: 0.7071075}
-  m_LocalPosition: {x: 17.26, y: 0, z: -31.05}
+  m_LocalPosition: {x: 17.26, y: 0, z: -28.72}
   m_LocalScale: {x: 10.663083, y: 6.9913, z: 0.1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -18906,7 +18905,7 @@ Transform:
   m_GameObject: {fileID: 1289621699}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.99144506, z: -0, w: 0.1305246}
-  m_LocalPosition: {x: -6.1240845, y: 0.1, z: 25.138023}
+  m_LocalPosition: {x: -5.67, y: 0.1, z: 25.75}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -19455,10 +19454,6 @@ PrefabInstance:
       value: Banque
       objectReference: {fileID: 0}
     - target: {fileID: 174454, guid: 7867ba7f5410daf41b58b5427b1d9554, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 174454, guid: 7867ba7f5410daf41b58b5427b1d9554, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -19999,6 +19994,10 @@ PrefabInstance:
     - target: {fileID: 1598034248799334, guid: 5fb125617629fb64386fdafd5ec4a612, type: 3}
       propertyPath: m_Name
       value: SM_FX_Glow_Ring_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1598034248799334, guid: 5fb125617629fb64386fdafd5ec4a612, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4870304741321898, guid: 5fb125617629fb64386fdafd5ec4a612, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20546,7 +20545,7 @@ Transform:
   m_GameObject: {fileID: 1398301021}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071062, z: -0, w: 0.7071075}
-  m_LocalPosition: {x: -10.11, y: 0, z: -31.05}
+  m_LocalPosition: {x: -10.11, y: 0, z: -28.61}
   m_LocalScale: {x: 10.663083, y: 6.9913, z: 0.1}
   m_ConstrainProportionsScale: 0
   m_Children: []
