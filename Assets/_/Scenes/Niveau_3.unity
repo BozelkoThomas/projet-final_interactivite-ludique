@@ -7228,8 +7228,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6262909198270846823, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6262909198270846823, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
       propertyPath: m_LocalRotation.y
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6262909198270846823, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6726631650928811617, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
       propertyPath: m_Height
@@ -7334,10 +7342,6 @@ PrefabInstance:
     - target: {fileID: 8814401918437512978, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
       propertyPath: SprintSpeed
       value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 8814401918437512978, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
-      propertyPath: FootstepAudioVolume
-      value: 0.15
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6656331903485792171, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
@@ -11205,7 +11209,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 7b747e2d507a8804498ad2fbf8ca7d62, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.2
+  m_Volume: 0.3
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -19069,7 +19073,7 @@ PrefabInstance:
       objectReference: {fileID: 653647445}
     - target: {fileID: 345803264490591482, guid: 4b8193ac1c162684b8124a5e1f094168, type: 3}
       propertyPath: nomDeLaScene
-      value: Accueil
+      value: Conclusion
       objectReference: {fileID: 0}
     - target: {fileID: 345803264490591482, guid: 4b8193ac1c162684b8124a5e1f094168, type: 3}
       propertyPath: musiqueSource
@@ -23056,7 +23060,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 7b747e2d507a8804498ad2fbf8ca7d62, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.2
+  m_Volume: 0.3
   m_Pitch: 1
   Loop: 1
   Mute: 0

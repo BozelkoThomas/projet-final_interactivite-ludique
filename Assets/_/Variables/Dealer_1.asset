@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Dealer_1
   m_EditorClassIdentifier: Assembly-CSharp::HeneGames.DialogueSystem.DialogueCharacter
   characterPhoto: {fileID: 21300000, guid: 82d41a6c889336c4aad4e034a2d7cbd4, type: 3}
-  characterName: Dealer
+  characterName: Le Fouineur

@@ -3687,6 +3687,18 @@ MonoBehaviour:
           m_StringArgument: Introduction
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1973964160}
+        m_TargetAssemblyTypeName: OkBye, Assembly-CSharp
+        m_MethodName: Quitter
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1494618185
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5614,6 +5626,10 @@ PrefabInstance:
       propertyPath: delaiAvantChangement
       value: 0.2
       objectReference: {fileID: 0}
+    - target: {fileID: 5328281192922735295, guid: 4b8193ac1c162684b8124a5e1f094168, type: 3}
+      propertyPath: boutonJouer
+      value: 
+      objectReference: {fileID: 1241324835}
     - target: {fileID: 5654753201871114526, guid: 4b8193ac1c162684b8124a5e1f094168, type: 3}
       propertyPath: m_LocalPosition.x
       value: 597.6808
@@ -5663,6 +5679,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4b8193ac1c162684b8124a5e1f094168, type: 3}
+--- !u!114 &1973964160 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5328281192922735295, guid: 4b8193ac1c162684b8124a5e1f094168, type: 3}
+  m_PrefabInstance: {fileID: 1973964159}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c356051eb80a6847ae8cc6b4fe9e16a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OkBye
 --- !u!1001 &1975904593
 PrefabInstance:
   m_ObjectHideFlags: 0

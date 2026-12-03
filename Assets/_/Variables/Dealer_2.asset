@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Dealer_2
   m_EditorClassIdentifier: Assembly-CSharp::HeneGames.DialogueSystem.DialogueCharacter
   characterPhoto: {fileID: 21300000, guid: d7309fdb1d70ca94489befb58f309f38, type: 3}
-  characterName: Dealer
+  characterName: L'Opportuniste

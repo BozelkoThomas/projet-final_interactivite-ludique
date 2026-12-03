@@ -20118,7 +20118,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: e95b2a0aea86a034c9e82aa02c5a7052, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.4
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -22767,10 +22767,6 @@ PrefabInstance:
     - target: {fileID: 8814401918437512978, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
       propertyPath: CameraAngleOverride
       value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 8814401918437512978, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
-      propertyPath: FootstepAudioVolume
-      value: 0.15
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6656331903485792171, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}

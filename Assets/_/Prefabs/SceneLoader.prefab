@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5654753201871114526}
   - component: {fileID: 345803264490591482}
+  - component: {fileID: 5328281192922735295}
   m_Layer: 0
   m_Name: SceneLoader
   m_TagString: Untagged
@@ -54,3 +55,15 @@ MonoBehaviour:
   ecranNoir: {fileID: 0}
   fadeAudio: 1
   musiqueSource: {fileID: 0}
+--- !u!114 &5328281192922735295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8069079244371751390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c356051eb80a6847ae8cc6b4fe9e16a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OkBye

@@ -165,7 +165,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 264227243976150155, guid: 45ee28361d9f2804b859e66c5e9a9b35, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.385002
+      value: 8.776001
       objectReference: {fileID: 0}
     - target: {fileID: 264227243976150155, guid: 45ee28361d9f2804b859e66c5e9a9b35, type: 3}
       propertyPath: m_LocalRotation.w
@@ -13388,7 +13388,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &734573260
 Transform:
   m_ObjectHideFlags: 0
@@ -21275,7 +21275,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 488338, guid: 1b9925b02d7968d45b8d566ed8ca99b5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.416
+      value: 8.807
       objectReference: {fileID: 0}
     - target: {fileID: 488338, guid: 1b9925b02d7968d45b8d566ed8ca99b5, type: 3}
       propertyPath: m_LocalRotation.w
@@ -40393,8 +40393,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6262909198270846823, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6262909198270846823, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
       propertyPath: m_LocalRotation.y
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6262909198270846823, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6726631650928811617, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
       propertyPath: m_Height
@@ -40487,10 +40495,6 @@ PrefabInstance:
     - target: {fileID: 8814401918437512978, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
       propertyPath: SprintSpeed
       value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 8814401918437512978, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
-      propertyPath: FootstepAudioVolume
-      value: 0.15
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6656331903485792171, guid: d858de704de57ff439a1e037e0f8ac55, type: 3}
