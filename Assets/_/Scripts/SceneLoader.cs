@@ -22,18 +22,36 @@ public class SceneLoader : MonoBehaviour
     public AudioSource musiqueSource;  // Optionnel : glisse ta musique ici (sinon agit sur tout le jeu)
 
     private float volumeCible = 1f;
+    private bool enTransition = false;
 
     private void Awake()
     {
-        // Sauvegarde le volume de départ configuré dans l'Inspecteur
-        volumeCible = (musiqueSource != null) ? musiqueSource.volume : 1f;
+        volumeCible = (musiqueSource != null)
+            ? Mathf.Clamp01(musiqueSource.volume)
+            : Mathf.Clamp01(AudioListener.volume);
+
+        // Évite tout flash visuel au premier frame sur WebGL
+        if (ecranNoir != null && fadeInAuDemarrage)
+        {
+            ecranNoir.alpha = 1f;
+            ecranNoir.blocksRaycasts = true;
+        }
     }
 
     private void Start()
     {
-        if (fadeInAuDemarrage && ecranNoir != null)
+        if (ecranNoir != null)
         {
-            StartCoroutine(FadeIn());
+            if (fadeInAuDemarrage)
+            {
+                StartCoroutine(FadeIn());
+            }
+            else
+            {
+                ecranNoir.alpha = 0f;
+                ecranNoir.blocksRaycasts = false;
+                SetVolume(1f);
+            }
         }
     }
 
@@ -41,59 +59,75 @@ public class SceneLoader : MonoBehaviour
     {
         if (!fadeAudio) return;
 
+        ratio = Mathf.Clamp01(ratio);
+
         if (musiqueSource != null)
             musiqueSource.volume = volumeCible * ratio;
         else
-            AudioListener.volume = ratio;
+            AudioListener.volume = volumeCible * ratio;
     }
 
     IEnumerator FadeIn()
     {
+        enTransition = true;
         ecranNoir.alpha = 1f;
         ecranNoir.blocksRaycasts = true;
-        SetVolume(0f); // Son coupé au départ
+        SetVolume(0f);
 
         if (delaiAvantFadeIn > 0f)
-            yield return new WaitForSeconds(delaiAvantFadeIn);
+            yield return new WaitForSecondsRealtime(delaiAvantFadeIn);
 
         float tempsEcoule = 0f;
-        while (tempsEcoule < dureeFadeIn)
+        float duree = Mathf.Max(0.0001f, dureeFadeIn);
+
+        while (tempsEcoule < duree)
         {
-            tempsEcoule += Time.deltaTime;
-            float progression = Mathf.Clamp01(tempsEcoule / dureeFadeIn);
+            tempsEcoule += Time.unscaledDeltaTime;
+            float progression = Mathf.Clamp01(tempsEcoule / duree);
 
             ecranNoir.alpha = 1f - progression;
-            SetVolume(progression); // Le son monte progressivement
+            SetVolume(progression);
             yield return null;
         }
 
         ecranNoir.alpha = 0f;
         SetVolume(1f);
         ecranNoir.blocksRaycasts = false;
+        enTransition = false;
     }
 
     public void ChangeLaScene()
     {
+        if (enTransition) return;
+        if (string.IsNullOrWhiteSpace(nomDeLaScene))
+        {
+            Debug.LogWarning("[SceneLoader] Le nom de la scène cible est vide.");
+            return;
+        }
+
         StartCoroutine(AttendreEtChanger());
     }
 
     IEnumerator AttendreEtChanger()
     {
+        enTransition = true;
+
         if (delaiAvantFadeOut > 0f)
-            yield return new WaitForSeconds(delaiAvantFadeOut);
+            yield return new WaitForSecondsRealtime(delaiAvantFadeOut);
 
         if (ecranNoir != null)
         {
             ecranNoir.blocksRaycasts = true;
             float tempsEcoule = 0f;
+            float duree = Mathf.Max(0.0001f, dureeFadeOut);
 
-            while (tempsEcoule < dureeFadeOut)
+            while (tempsEcoule < duree)
             {
-                tempsEcoule += Time.deltaTime;
-                float progression = Mathf.Clamp01(tempsEcoule / dureeFadeOut);
+                tempsEcoule += Time.unscaledDeltaTime;
+                float progression = Mathf.Clamp01(tempsEcoule / duree);
 
                 ecranNoir.alpha = progression;
-                SetVolume(1f - progression); // Le son baisse progressivement
+                SetVolume(1f - progression);
                 yield return null;
             }
 
@@ -102,11 +136,10 @@ public class SceneLoader : MonoBehaviour
         }
 
         if (delaiApresFadeOut > 0f)
-            yield return new WaitForSeconds(delaiApresFadeOut);
+            yield return new WaitForSecondsRealtime(delaiApresFadeOut);
 
-        // Réinitialise le volume global avant de charger la scène suivante si AudioListener était utilisé
-        if (musiqueSource == null && !fadeInAuDemarrage)
-            AudioListener.volume = 1f;
+        // Restaure le volume cible avant le changement de scène
+        SetVolume(1f);
 
         SceneManager.LoadScene(nomDeLaScene);
     }
